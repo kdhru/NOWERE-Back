@@ -54,7 +54,7 @@ INSTRUCTIONS:
     ];
 
     const response = await openai.chat.completions.create({
-      model: "gemini-2.5-flash",
+      model: "openrouter/free",
       messages: messages,
       temperature: 0.5,
       max_tokens: 1500,
